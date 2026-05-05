@@ -1,0 +1,44 @@
+{
+  "defaults": {
+    "elevation_percentile": 0.15,
+    "slope_max_degrees": 10.0,
+    "openness_radius_m": 100.0,
+    "openness_max_relief_m": 25.0,
+    "cluster_eps_m": 50.0,
+    "cluster_min_samples": 8,
+    "min_site_area_sqm": 667.0,
+    "target_area_mu": 10.0,
+    "expand_km": 5.0,
+    "max_candidates": 10
+  },
+  "presets": {
+    "camping": {
+      "description": "露营地",
+      "elevation_percentile": 0.30,
+      "slope_max_degrees": 5.0,
+      "min_site_area_sqm": 667.0,
+      "openness_max_relief_m": 25.0
+    },
+    "building": {
+      "description": "建房/宅基地",
+      "elevation_percentile": 0.20,
+      "slope_max_degrees": 3.0,
+      "min_site_area_sqm": 333.0,
+      "openness_max_relief_m": 15.0
+    },
+    "farming": {
+      "description": "农业用地",
+      "elevation_percentile": 0.40,
+      "slope_max_degrees": 10.0,
+      "min_site_area_sqm": 3335.0,
+      "openness_max_relief_m": 25.0
+    },
+    "viewpoint": {
+      "description": "观景台/瞭望点",
+      "elevation_percentile": 0.10,
+      "slope_max_degrees": 8.0,
+      "min_site_area_sqm": 133.0,
+      "openness_max_relief_m": 20.0
+    }
+  }
+}

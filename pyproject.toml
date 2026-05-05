@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outdoor-site-selection"
+version = "0.1.0"
+description = "Find outdoor sites matching terrain requirements using SRTM DEM data"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "certifi>=2024.0",
+    "geopy>=2.4",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "shapely>=2.0",
+    "scipy>=1.10",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+amap = ["requests>=2.31"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+outdoor-site-selection = "outdoor_site_selection.cli:main"
