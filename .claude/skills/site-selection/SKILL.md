@@ -53,7 +53,6 @@ allowed-tools: [Bash, Read]
 ### 第二步：运行选址流水线
 
 ```bash
-cd /Users/cc/Desktop/Outdoor-Site-Selection
 python -m outdoor_site_selection select "<location>" \
   [--target-area-mu <亩>] \
   [--max-slope <度>] \
